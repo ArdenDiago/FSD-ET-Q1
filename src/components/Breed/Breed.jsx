@@ -24,9 +24,8 @@ export default function Breed() {
 
     return (
         <>
-            <section className="bg-white border-gray-200 dark:bg-gray-900">
-                {console.log(status)}
-                <h1 className="text-white text-bold justify-center">OUR BREEDS</h1>
+            <section id="Breeds" className="bg-white border-gray-200 dark:bg-gray-900 ">
+                <h1 className="max-w-2xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-6xl dark:text-white">OUR BREEDS:</h1>
                 {
                     status ?
                         <div className="flex gap-6 p-6 flex-wrap">
